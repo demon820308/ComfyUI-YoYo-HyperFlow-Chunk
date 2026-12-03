@@ -1,0 +1,18 @@
+[project]
+name = "comfyui-yoyo-hyperflow-chunk"
+description = "Token-chunked SwiGLU FeedForward for MiniMax H3 with per-block HyperFlow Flash LowRankLinear compatibility to reduce peak VRAM."
+version = "1.0.0"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+classifiers = ["Operating System :: OS Independent"]
+
+[project.urls]
+Repository = "https://github.com/demon820308/ComfyUI-YoYo-HyperFlow-Chunk"
+Issues = "https://github.com/demon820308/ComfyUI-YoYo-HyperFlow-Chunk/issues"
+
+[tool.comfy]
+PublisherId = "demon820308"
+DisplayName = "ComfyUI YoYo HyperFlow Chunk FeedForward"
+Icon = ""
